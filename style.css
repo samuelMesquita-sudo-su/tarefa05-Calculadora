@@ -1,0 +1,70 @@
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    background:#222;
+    font-family:Arial;
+}
+
+.calculadora{
+    background:#333;
+    padding:20px;
+    border-radius:10px;
+}
+
+#display{
+    width:100%;
+    height:50px;
+    font-size:20px;
+    margin-bottom:10px;
+    text-align:right;
+    padding:5px;
+}
+
+.botoes{
+    display:grid;
+    grid-template-columns:repeat(4,60px);
+    gap:10px;
+}
+
+button{
+    height:50px;
+    font-size:18px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#aaa;
+}
+
+.clear{
+    background:red;
+    color:white;
+}
+
+.equal{
+    grid-column: span 2;
+}
+
+.clear{
+    grid-column: span 2;
+}
+
+/*.meio{
+    grid-column: 2;
+}*/
+
+.linha-centro button{
+    flex:1;
+}
+
+.linha-centro{
+    grid-column: span 4;
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    min-width: 100px;
+}
