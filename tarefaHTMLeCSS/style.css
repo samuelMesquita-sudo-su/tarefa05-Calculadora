@@ -1,0 +1,48 @@
+body{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+    background-color: #696666;
+}
+
+h1, h2, h3, h4, h5, h6{
+    color: red;
+    font-size: 50px;
+    background-color: gray;
+}
+
+p, ul{
+    color: aliceblue;
+}
+
+/*div, h1{
+    color : green;
+    font-size: 14px;
+    font-size: 900;
+    text-decoration: overline;
+}*/
+
+
+img{
+    width: 300px;
+    height: 300px;
+    border-radius: 10px;
+}
+
+.formulario{
+    border-color: gray ;
+    border-style: dashed;
+}
+
+table{
+    border-collapse: collapse;
+}
+
+a {
+    text-decoration:none;
+}
+
+a:hover{
+    color: red;
+    text-decoration: underline ;
+}
+
